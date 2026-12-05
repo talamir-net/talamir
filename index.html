@@ -142,4 +142,6 @@ document.querySelectorAll('.rv').forEach(e=>io.observe(e));
 const secs=[...document.querySelectorAll('section')],links=[...document.querySelectorAll('nav a')];
 addEventListener('scroll',()=>{let c=secs[0].id;secs.forEach(s=>{if(scrollY+200>=s.offsetTop)c=s.id});links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+c))});
 </script>
+<script src="cv.js"></script>
+<script>document.querySelectorAll('a[href="Tal-Amir-CV.pdf"]').forEach(function(a){a.addEventListener("click",function(e){if(!window.CV_B64)return;e.preventDefault();var b=atob(window.CV_B64),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);var l=document.createElement("a");l.href=URL.createObjectURL(new Blob([u],{type:"application/pdf"}));l.download="Tal-Amir-CV.pdf";document.body.appendChild(l);l.click();l.remove()})});</script>
 </body></html>
