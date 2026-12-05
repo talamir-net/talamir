@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="he" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>טל עמיר | Tech · AI · Markets</title>
+<meta name="description" content="Tal Amir: IT & cloud leader. Tech, AI, markets, and motorcycles.">
+<meta property="og:title" content="Tal Amir | Tech · AI · Markets"><meta property="og:type" content="website"><meta property="og:url" content="https://talamir.net">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@300;400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0f17;--bg2:#111826;--card:#151d2c;--text:#e8edf5;--mut:#9aa7bb;--acc:#2dd4bf;--acc2:#818cf8;--line:#243047}
+[data-theme=light]{--bg:#f6f8fb;--bg2:#eaeff6;--card:#fff;--text:#0f172a;--mut:#51607a;--acc:#0d9488;--acc2:#4f46e5;--line:#d6deea}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Heebo,system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;transition:background .3s,color .3s}
+a{color:inherit}
+header{position:fixed;inset:0 0 auto 0;z-index:10;display:flex;align-items:center;gap:16px;padding:12px 24px;backdrop-filter:blur(14px);background:color-mix(in srgb,var(--bg) 78%,transparent);border-bottom:1px solid var(--line)}
+header .logo{font-weight:800;letter-spacing:.5px}
+nav{display:flex;gap:18px;margin-inline-start:auto;overflow-x:auto;white-space:nowrap}
+nav a{text-decoration:none;color:var(--mut);font-size:.95rem}nav a:hover,nav a.on{color:var(--acc)}
+.tools{display:flex;gap:8px}
+.tools button{background:var(--card);color:var(--text);border:1px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer;font:inherit;font-size:.85rem}
+section{min-height:100vh;padding:110px 24px 60px;display:flex;align-items:center}
+.wrap{max-width:980px;margin:0 auto;width:100%}
+.hero{background:radial-gradient(900px 500px at 70% 10%,color-mix(in srgb,var(--acc) 22%,transparent),transparent),radial-gradient(700px 420px at 10% 90%,color-mix(in srgb,var(--acc2) 20%,transparent),transparent)}
+.avatar{width:140px;height:140px;border-radius:50%;display:grid;place-items:center;font-size:3rem;font-weight:800;color:#06222a;background:linear-gradient(135deg,var(--acc),var(--acc2));box-shadow:0 20px 60px -20px var(--acc)}
+h1{font-size:clamp(2.6rem,7vw,5rem);line-height:1.05;margin:22px 0 10px;font-weight:800}
+.tag{font-size:clamp(1.1rem,2.4vw,1.5rem);color:var(--mut);max-width:640px}
+.tag b{color:var(--acc);font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.btn{display:inline-block;padding:12px 22px;border-radius:12px;text-decoration:none;font-weight:600;border:1px solid var(--line);background:var(--card)}
+.btn.p{background:linear-gradient(135deg,var(--acc),var(--acc2));color:#04141a;border:0}
+h2{font-size:clamp(1.8rem,4vw,2.8rem);margin:0 0 24px;font-weight:800}
+h2:after{content:"";display:block;width:56px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--acc),var(--acc2));margin-top:10px}
+.alt{background:var(--bg2)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;transition:transform .25s,border-color .25s}
+.card:hover{transform:translateY(-4px);border-color:var(--acc)}
+.card h3{margin:0 0 6px;font-size:1.15rem}.card p{margin:0;color:var(--mut)}
+.tl{border-inline-start:2px solid var(--line);padding-inline-start:22px;display:grid;gap:22px}
+.job{position:relative}.job:before{content:"";position:absolute;inset-inline-start:-29px;top:8px;width:12px;height:12px;border-radius:50%;background:var(--acc)}
+.job h3{margin:0;font-size:1.1rem}.job .d{color:var(--acc);font-size:.9rem;direction:ltr;unicode-bidi:isolate;text-align:start}[dir=rtl] .job .d{text-align:right}.job ul{margin:6px 0 0;padding-inline-start:20px;color:var(--mut)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}.chips span{border:1px solid var(--line);background:var(--card);padding:4px 12px;border-radius:999px;font-size:.88rem;color:var(--mut)}
+.moto{background:linear-gradient(160deg,#1a1410,#0b0f17 70%);color:#f3ece4}
+[data-theme=light] .moto{background:linear-gradient(160deg,#f2e6d6,#f6f8fb 70%);color:#2a1e12}
+.moto .card{background:rgba(255,255,255,.06)}[data-theme=light] .moto .card{background:rgba(255,255,255,.7)}
+.moto .card p{color:inherit;opacity:.75}
+.links{display:flex;flex-wrap:wrap;gap:12px}
+footer{padding:30px 24px;text-align:center;color:var(--mut);border-top:1px solid var(--line)}
+.rv{opacity:0;transform:translateY(28px);transition:opacity .8s,transform .8s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media(max-width:700px){header{padding:10px 14px;flex-wrap:wrap}nav{order:3;width:100%;margin:0}section{padding:130px 18px 50px;min-height:auto}}
+[lang=en]{direction:ltr}
+</style>
+</head>
+<body>
+<header>
+<span class="logo">TAL AMIR</span>
+<nav id="nav"><a href="#home" data-i="n_home"></a><a href="#about" data-i="n_about"></a><a href="#exp" data-i="n_exp"></a><a href="#ai" data-i="n_ai"></a><a href="#tech" data-i="n_tech"></a><a href="#moto" data-i="n_moto"></a><a href="#contact" data-i="n_contact"></a></nav>
+<div class="tools"><button id="lang" aria-label="language">EN</button><button id="theme" aria-label="theme">☀</button></div>
+</header>
+
+<section id="home" class="hero"><div class="wrap rv">
+<div class="avatar" role="img" aria-label="Tal Amir">TA</div>
+<h1 data-i="name"></h1>
+<p class="tag" data-i="tag"></p>
+<div class="btns"><a class="btn p" href="#contact" data-i="b_contact"></a><a class="btn" href="Tal-Amir-CV.pdf" download data-i="b_cv"></a><a class="btn" href="https://www.linkedin.com/in/talamir/" target="_blank" rel="noopener">LinkedIn</a></div>
+</div></section>
+
+<section id="about" class="alt"><div class="wrap rv">
+<h2 data-i="h_about"></h2>
+<p style="font-size:1.15rem;max-width:760px" data-i="about"></p>
+<div class="chips"><span data-i="c1"></span><span data-i="c2"></span><span data-i="c3"></span><span data-i="c4"></span></div>
+</div></section>
+
+<section id="exp"><div class="wrap">
+<h2 class="rv" data-i="h_exp"></h2>
+<div class="tl">
+<div class="job rv"><h3 data-i="j1t"></h3><div class="d">07/2023 – <span data-i="now"></span></div><ul><li data-i="j1a"></li><li data-i="j1b"></li><li data-i="j1c"></li></ul></div>
+<div class="job rv"><h3>Cloud &amp; IT Lead, Genpact</h3><div class="d">10/2021 – 01/2023</div><ul><li>Led the production cloud team hosted in Azure; maintained SLA and KPIs</li><li>Recruited and trained the entire product support team</li><li>Led 3 teams with a total of 12 direct reports</li></ul></div>
+<div class="job rv"><h3>Director of IT, Nova Lumos</h3><div class="d">06/2015 – 08/2020</div><ul><li>Set up and managed all IT in Israel and Africa, hundreds of users</li><li>AWS and Azure infrastructure with hundreds of servers</li><li>Supported growth fourfold in two years and reduced costs by 30%</li></ul></div>
+<div class="job rv"><h3>Director of IT, Technological Projects Manager, Mutual Art</h3><div class="d">04/2012 – 04/2014</div><ul><li>Reported to the CEO and VP of Operations; VMware and Azure</li><li>Managed the logistics system operating in 77 countries</li></ul></div>
+<div class="job rv"><h3>Senior Systems Administrator, Vidyo</h3><div class="d">04/2010 – 09/2011</div><ul><li>Migrated the server farm; grew infrastructure 5x in 18 months while lowering costs</li></ul></div>
+<div class="job rv"><h3>Owner, CompuTec (IT consulting) · Director of IT, Did-IT</h3><div class="d">02/2006 – 09/2010</div></div>
+</div>
+<div class="btns rv"><a class="btn p" href="Tal-Amir-CV.pdf" download data-i="b_cv"></a></div>
+<div class="chips rv"><span>AWS</span><span>Azure</span><span>vSphere</span><span>Hyper-V</span><span>Windows Server</span><span>Linux</span><span>Google Workspace</span><span>Office 365</span><span>MCSE</span><span>RHCE</span></div>
+</div></section>
+
+<section id="ai" class="alt"><div class="wrap">
+<h2 class="rv" data-i="h_ai"></h2>
+<div class="grid">
+<div class="card rv"><h3 data-i="ai1t"></h3><p data-i="ai1"></p></div>
+<div class="card rv"><h3 data-i="ai2t"></h3><p data-i="ai2"></p></div>
+<div class="card rv"><h3 data-i="ai3t"></h3><p data-i="ai3"></p></div>
+</div></div></section>
+
+<section id="tech"><div class="wrap">
+<h2 class="rv" data-i="h_tech"></h2>
+<div class="grid">
+<div class="card rv"><h3 data-i="t1t"></h3><p data-i="t1"></p></div>
+<div class="card rv"><h3 data-i="t2t"></h3><p data-i="t2"></p></div>
+<div class="card rv"><h3 data-i="t3t"></h3><p data-i="t3"></p></div>
+</div>
+<div class="btns rv"><a class="btn" href="https://www.linkedin.com/in/talamir/" target="_blank" rel="noopener" data-i="b_posts"></a></div>
+</div></section>
+
+<section id="moto" class="moto"><div class="wrap">
+<h2 class="rv" data-i="h_moto"></h2>
+<div class="grid">
+<div class="card rv"><h3>BMW R1200GS</h3><p data-i="m1"></p></div>
+<div class="card rv"><h3>Adventurerider</h3><p data-i="m2"></p></div>
+</div>
+<div class="btns rv"><a class="btn p" href="https://www.adventurerider.co.il" target="_blank" rel="noopener">adventurerider.co.il</a></div>
+</div></section>
+
+<section id="contact" class="alt"><div class="wrap rv">
+<h2 data-i="h_contact"></h2>
+<p class="tag" data-i="contact_p"></p>
+<div class="btns">
+<a class="btn p" href="mailto:tal@talamir.net">tal@talamir.net</a>
+<a class="btn" href="https://api.whatsapp.com/send?phone=972504202295" target="_blank" rel="noopener">WhatsApp</a>
+<a class="btn" href="tel:+972504202295" dir="ltr">+972-50-420-2295</a>
+</div>
+<div class="links" style="margin-top:22px" dir="ltr"><a class="btn" href="https://www.linkedin.com/in/talamir/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://x.com/talamir" target="_blank" rel="noopener">X</a><a class="btn" href="https://www.instagram.com/amirtal33" target="_blank" rel="noopener">Instagram</a><a class="btn" href="https://www.youtube.com/talamir" target="_blank" rel="noopener">YouTube</a><a class="btn" href="https://www.facebook.com/talamir" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://t.me/talamir" target="_blank" rel="noopener">Telegram</a><a class="btn" href="https://www.tiktok.com/@talamir" target="_blank" rel="noopener">TikTok</a></div>
+</div></section>
+<footer dir="ltr">© <span id="y"></span> Tal Amir</footer>
+
+<script>
+const T={he:{n_home:"בית",n_about:"עליי",n_exp:"ניסיון",n_ai:"AI",n_tech:"טק וענן",n_moto:"אופנועים",n_contact:"צור קשר",name:"טל עמיר",tag:"<b>Tech · AI · Markets.</b> ענן, מערכות מידע ושוקי הון.",b_contact:"צור קשר",b_cv:"הורדת קורות חיים (PDF)",h_about:"עליי",about:"מומחה בתכנון, הקמה וניהול של מערכות מידע, עם דגש על וירטואליזציה ופלטפורמות ענן. ניסיון בניהול IT רב-אתרי, כולל אתר של 150 עובדים ואתרי ייצור מרוחקים. מרכיב בעצמי צוות סוכני AI, ועוקב מקרוב אחר עולם שוק ההון.",c1:"ענן ווירטואליזציה",c2:"ניהול צוותים ותקציבים",c3:"פרויקטים בינלאומיים",c4:"אבטחת מידע",h_exp:"ניסיון מקצועי",now:"היום",j1t:"IT Manager, Israel & Manufacturing Sites, global space-technology company",j1a:"מערכות מידע תאגידיות לאתר ישראל (כ-150 עובדים): רשת, עמדות, רכש ותמיכה",j1b:"תשתיות מחשוב בשלושה אתרי ייצור מרוחקים",j1c:"אבטחת מידע, ציות (בקרת יצוא, אנטי-שחיתות), תקציב וספקים",h_ai:"בינה מלאכותית",ai1t:"צוות סוכני AI",ai1:"בניית צוות סוכנים אישי שעוזר בעבודה ובחיי היום-יום.",ai2t:"בניית מוצרים עם AI",ai2:"שימוש בכלי AI ליצירת מוצרים דיגיטליים מהר יותר.",ai3t:"למידה ושיתוף",ai3:"קורס AI יוצר, ופוסטים על מה שעובד ומה לא.",h_tech:"טק וענן",t1t:"ענן ותשתיות",t1:"AWS, Azure, vSphere, Hyper-V, בניית סביבות ושמירה על SLA.",t2t:"אבטחה וציות",t2:"כלי אבטחה, ניטור ותיעוד בסביבות רב-אתריות.",t3t:"מנהיגות טכנולוגית",t3:"הקמת צוותים, תקציבים ופרויקטים מקצה לקצה.",b_posts:"פוסטים ב-LinkedIn",h_moto:"אופנועים",m1:"רוכב על BMW R1200GS: טיולים, שטח ודרכים ארוכות.",m2:"אפליקציה לרוכבים: יומן רכיבה, ניהול אופנועים וקהילה.",h_contact:"צור קשר",contact_p:"אשמח לשמוע ממך.",b_all:"כל הקישורים"},
+en:{n_home:"Home",n_about:"About",n_exp:"Experience",n_ai:"AI",n_tech:"Tech & Cloud",n_moto:"Motorcycles",n_contact:"Contact",name:"Tal Amir",tag:"<b>Tech · AI · Markets.</b> Cloud, information systems and capital markets.",b_contact:"Get in touch",b_cv:"Download CV (PDF)",h_about:"About",about:"Expert in designing, building and running information systems, focused on virtualization and cloud platforms. Experienced in multi-site corporate IT, including a 150-person site and remote manufacturing locations. I run my own team of AI agents and follow the capital markets closely.",c1:"Cloud & virtualization",c2:"Team and budget leadership",c3:"International projects",c4:"Information security",h_exp:"Experience",now:"Present",j1t:"IT Manager, Israel & Manufacturing Sites, global space-technology company",j1a:"Corporate IT for the Israel site (about 150 people): network, endpoints, procurement, support",j1b:"Computing infrastructure at three remote manufacturing sites",j1c:"Security operations, compliance (export controls, anti-corruption), budget and vendors",h_ai:"Artificial Intelligence",ai1t:"AI agent team",ai1:"Building a personal team of agents that helps with work and daily life.",ai2t:"Building with AI",ai2:"Using AI tools to ship digital products faster.",ai3t:"Learning and sharing",ai3:"A generative AI course, and posts on what works and what does not.",h_tech:"Tech & Cloud",t1t:"Cloud and infrastructure",t1:"AWS, Azure, vSphere, Hyper-V, building environments and holding SLAs.",t2t:"Security and compliance",t2:"Security tools, monitoring and documentation across multi-site setups.",t3t:"Technology leadership",t3:"Building teams, budgets and projects end to end.",b_posts:"Posts on LinkedIn",h_moto:"Motorcycles",m1:"Riding a BMW R1200GS: tours, off-road and long roads.",m2:"An app for riders: ride log, bike management and community.",h_contact:"Contact",contact_p:"Happy to hear from you.",b_all:"All links"}};
+let lang=localStorage.getItem('lang')||'he',theme=localStorage.getItem('theme')||'dark';
+function apply(){const h=document.documentElement;h.lang=lang;h.dir=lang=='he'?'rtl':'ltr';h.dataset.theme=theme;
+document.querySelectorAll('[data-i]').forEach(e=>{const v=T[lang][e.dataset.i];if(v!==undefined)e.innerHTML=v});
+document.getElementById('lang').textContent=lang=='he'?'EN':'עב';document.getElementById('theme').textContent=theme=='dark'?'☀':'☾';
+document.title=lang=='he'?'טל עמיר | Tech · AI · Markets':'Tal Amir | Tech · AI · Markets'}
+document.getElementById('lang').onclick=()=>{lang=lang=='he'?'en':'he';localStorage.setItem('lang',lang);apply()};
+document.getElementById('theme').onclick=()=>{theme=theme=='dark'?'light':'dark';localStorage.setItem('theme',theme);apply()};
+document.getElementById('y').textContent=new Date().getFullYear();apply();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(e=>io.observe(e));
+const secs=[...document.querySelectorAll('section')],links=[...document.querySelectorAll('nav a')];
+addEventListener('scroll',()=>{let c=secs[0].id;secs.forEach(s=>{if(scrollY+200>=s.offsetTop)c=s.id});links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')=='#'+c))});
+</script>
+</body></html>
